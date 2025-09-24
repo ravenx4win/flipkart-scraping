@@ -1,0 +1,193 @@
+# Flipkart Scraper - Quick Commands Reference
+
+## Most Popular Commands
+
+# Quick laptop search
+python3 main.py --mode auto --query "laptop" --pages 1
+
+# Quick iPhone search
+python3 main.py --mode auto --query "iPhone" --pages 1
+
+# Quick mobile phone search
+python3 main.py --mode auto --query "mobile phone" --pages 1
+
+# Laptop market analysis
+python3 main.py --mode analyze --query "laptop" --pages 2
+
+# iPhone market analysis
+python3 main.py --mode analyze --query "iPhone" --pages 2
+
+# Interactive laptop search
+python3 main.py --mode interactive --query "laptop" --pages 1
+
+# Interactive iPhone search
+python3 main.py --mode interactive --query "iPhone" --pages 1
+
+## Electronics Searches
+
+# Samsung Galaxy
+python3 main.py --mode auto --query "Samsung Galaxy" --pages 1
+
+# OnePlus
+python3 main.py --mode auto --query "OnePlus" --pages 1
+
+# Xiaomi
+python3 main.py --mode auto --query "Xiaomi" --pages 1
+
+# MacBook
+python3 main.py --mode auto --query "MacBook" --pages 1
+
+# Gaming laptop
+python3 main.py --mode auto --query "gaming laptop" --pages 1
+
+# Headphones
+python3 main.py --mode auto --query "headphones" --pages 1
+
+# Bluetooth headphones
+python3 main.py --mode auto --query "Bluetooth headphones" --pages 1
+
+# Smart watch
+python3 main.py --mode auto --query "smart watch" --pages 1
+
+# Power bank
+python3 main.py --mode auto --query "power bank" --pages 1
+
+# Wireless earbuds
+python3 main.py --mode auto --query "wireless earbuds" --pages 1
+
+## Fashion & Lifestyle
+
+# Men's t-shirt
+python3 main.py --mode auto --query "men's t-shirt" --pages 1
+
+# Women's dress
+python3 main.py --mode auto --query "women's dress" --pages 1
+
+# Jeans
+python3 main.py --mode auto --query "jeans" --pages 1
+
+# Shoes
+python3 main.py --mode auto --query "shoes" --pages 1
+
+# Handbag
+python3 main.py --mode auto --query "handbag" --pages 1
+
+# Sunglasses
+python3 main.py --mode auto --query "sunglasses" --pages 1
+
+## Home & Kitchen
+
+# Microwave oven
+python3 main.py --mode auto --query "microwave oven" --pages 1
+
+# Air fryer
+python3 main.py --mode auto --query "air fryer" --pages 1
+
+# Blender
+python3 main.py --mode auto --query "blender" --pages 1
+
+# Coffee maker
+python3 main.py --mode auto --query "coffee maker" --pages 1
+
+# Wall clock
+python3 main.py --mode auto --query "wall clock" --pages 1
+
+# LED lights
+python3 main.py --mode auto --query "LED lights" --pages 1
+
+## Books & Media
+
+# Programming books
+python3 main.py --mode auto --query "programming books" --pages 1
+
+# Fiction novels
+python3 main.py --mode auto --query "fiction novels" --pages 1
+
+# Self help books
+python3 main.py --mode auto --query "self help books" --pages 1
+
+# Gaming console
+python3 main.py --mode auto --query "gaming console" --pages 1
+
+# Gaming mouse
+python3 main.py --mode auto --query "gaming mouse" --pages 1
+
+# Gaming keyboard
+python3 main.py --mode auto --query "gaming keyboard" --pages 1
+
+## Special Modes
+
+# Trending products
+python3 main.py --mode trending
+
+# Electronics category
+python3 main.py --mode category --category electronics
+
+# Fashion category
+python3 main.py --mode category --category fashion
+
+# Home category
+python3 main.py --mode category --category home
+
+# Bulk scraping
+python3 main.py --mode bulk
+
+# iPhone automation
+python3 main.py --mode iphone --pages 2
+
+# iPhone 17 models search (comprehensive automation)
+
+python3 main.py --mode auto --query "iPhone 17" --pages 2
+# iPhone 17 Pro Max search
+python3 main.py --mode auto --query "iPhone 17 Pro Max" --pages 1
+
+# iPhone 17 Pro search
+python3 main.py --mode auto --query "iPhone 17 Pro" --pages 1
+
+# iPhone 17 Plus search
+python3 main.py --mode auto --query "iPhone 17 Plus" --pages 1
+
+## Scheduled Automation
+
+# Schedule iPhone automation every 6 hours
+python3 main.py --mode iphone --schedule 6
+
+# Schedule laptop search every 4 hours
+python3 main.py --mode auto --query "laptop" --schedule 4
+
+# Schedule mobile phone search every 8 hours
+python3 main.py --mode auto --query "mobile phone" --schedule 8
+
+## Prefect Workflow (Professional Scheduling)
+
+# Prefect workflow for iPhone 17 (with retries and monitoring)
+python3 main.py --mode prefect --query "iPhone 17" --pages 2
+
+# Prefect workflow for PlayStation 5
+python3 main.py --mode prefect --query "PlayStation 5" --pages 2
+
+# Prefect workflow for laptop analysis
+python3 main.py --mode prefect --query "laptop" --pages 2
+
+## Advanced Commands
+
+# Multiple pages
+python3 main.py --mode auto --query "laptop" --pages 3
+
+# Headless mode
+python3 main.py --mode auto --query "laptop" --headless
+
+# Help
+python3 main.py --help
+
+## Custom Queries
+
+# Replace "your search term" with your desired query
+python3 main.py --mode auto --query "your search term" --pages 1
+
+# Examples:
+python3 main.py --mode auto --query "Dell Inspiron" --pages 1
+python3 main.py --mode auto --query "iPhone 15 Pro Max" --pages 1
+python3 main.py --mode auto --query "Samsung Galaxy S24" --pages 1
+python3 main.py --mode auto --query "MacBook Air M2" --pages 1
+python3 main.py --mode auto --query "Sony WH-1000XM4" --pages 1
